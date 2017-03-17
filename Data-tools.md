@@ -7,6 +7,8 @@ Tools that have their own page will be linked. Others will likely get pages as t
 
 * Google Docs/Libre Office/Excel
 * Piktochart
+* Infogram
+* DataWrapper
 * Google Refine
 * Tabula
 * Fusion Tables
@@ -16,5 +18,7 @@ Tools that have their own page will be linked. Others will likely get pages as t
 * Leaflet.js
 * D3.js
 * P5.js
+* RAW
+* 
 
 
