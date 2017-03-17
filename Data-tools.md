@@ -11,6 +11,7 @@ Tools that have their own page will be linked. Others will likely get pages as t
 * DataWrapper
 * Google Refine
 * Tabula
+* Tableau Public
 * Fusion Tables
 * MapShaper
 * CartoDB
