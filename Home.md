@@ -1,4 +1,4 @@
-# Data journalism tips and tricks
+# The not-data-journalism handbook
 
 [Data Journalism for Beginners](https://github.com/alastairotter/data-journalism-beginners/wiki/_new) is an occasional blog on what could loosely be called data journalism and and data visualisation. It's part experiment, part personal notes and part instructive (hopefully). 
 
