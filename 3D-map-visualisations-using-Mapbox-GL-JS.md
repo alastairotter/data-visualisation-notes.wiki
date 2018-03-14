@@ -4,3 +4,5 @@ The map we're going to make is very simple and doesn't necessarily represent act
 
 The final product will look something like this: 
 
+[[https://github.com/alastairotter/data-journalism-beginners/blob/master/Screen%20Shot%202018-03-14%20at%206.25.10%20PM.png]]
+
