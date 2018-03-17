@@ -60,5 +60,10 @@ Finally, we can draw our map with the new projection.
        .style("stroke-width", 0.3)
        .attr( "d", geoPath );
 
+Full example code for the map can be found [here](https://github.com/alastairotter/data-journalism-beginners/tree/master/examples/fit-d3-map-to-container)
 
+**Notes**
+1. This example code uses D3v4.
+2. D3.v4 recently added the [fitSize](https://bl.ocks.org/mbostock/19ffece0a45434b0eef3cc4f973d1e3d) feature which looks to simplify this process by a lot. 
+3. The map data is in geojson format. For larger, more detailed maps it's worth looking at storing the data in the topojson format which isa lot smaller.
 
